@@ -1,0 +1,8 @@
+{
+  "name": "Alonso Frutas y Verduras #3",
+  "description": "Verdulería y mercado local en Nosara, Guanacaste. Frutas, verduras, canastas listas, carnes San Martín y despensa con pedido fácil por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
